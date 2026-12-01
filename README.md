@@ -2,7 +2,7 @@
 
 **A collaborative AI and fintech engineering project**
 
-**[Vercel preview](https://money-mind-prod.vercel.app)** · **[GitHub profile](https://github.com/kasrabshz77)** · **[JARVIS showcase](https://github.com/kasrabshz77/jarvisAi-showcase)**
+**[Vercel preview](https://money-mind-prod.vercel.app)** · **[GitHub profile](https://github.com/kasrabshz77)**
 
 > **Project status:** Actively developed. The application is not presented here as a publicly launched banking product. The Vercel address comes from the project's deployment documentation; public access and availability should be checked before using it in an application or live presentation.
 
